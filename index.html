@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>21w12 — барбершоп мужского стиля</title>
+  <meta name="description" content="21w12 — мужской стиль и точный срез. Стрижки, оформление бороды, королевское бритьё. Запись в Telegram.">
+  <meta name="theme-color" content="#F2F4F7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <div class="header__bar">
+      <a class="logo" href="#top" aria-label="21w12 — на главную">
+        <span class="logo__mark" aria-hidden="true">21</span>
+        <span class="logo__text">21w12</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#barbers">Барберы</a>
+        <a href="#services">Услуги</a>
+        <a href="#works">Наши работы</a>
+      </nav>
+
+      <!-- TODO: заменить https://t.me на ссылку менеджера -->
+      <a class="btn btn--dark header__cta" href="https://t.me" target="_blank" rel="noopener">
+        Записаться
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__word" aria-hidden="true">21W12</div>
+
+    <div class="wrap hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow">Барбершоп · Москва</p>
+        <h1 class="hero__title">Мужской стиль<br>и точный срез</h1>
+        <p class="hero__lead">Не просто стрижка, а выверенный образ: форма, борода и детали, которые держат его каждый день.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="https://t.me" target="_blank" rel="noopener">
+            Записаться
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#services">Услуги и цены</a>
+        </div>
+
+        <ul class="stats">
+          <li class="stat"><span class="stat__value">7 лет</span><span class="stat__label">опыта</span></li>
+          <li class="stat"><span class="stat__value">4,9</span><span class="stat__label">рейтинг</span></li>
+          <li class="stat"><span class="stat__value">45 мин</span><span class="stat__label">стрижка</span></li>
+        </ul>
+      </div>
+
+      <!-- ФОТО-ЗАГЛУШКА: заменить на портрет основателя -->
+      <figure class="founder reveal">
+        <img src="assets/founder.jpg" alt="Владислав, основатель барбершопа 21w12" width="900" height="1200">
+        <figcaption class="founder__plate">
+          <span class="founder__name">Владислав</span>
+          <span class="founder__role">Основатель</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- БАРБЕРЫ -->
+  <section class="section" id="barbers">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Команда</p>
+          <h2 class="title">Наши барберы</h2>
+        </div>
+        <p class="section__note">Четыре мастера, которые знают форму головы и характер клиента.</p>
+      </div>
+
+      <div class="barbers__grid">
+        <!-- ФОТО-ЗАГЛУШКИ: карточки барберов -->
+        <article class="barber reveal">
+          <div class="barber__media">
+            <span class="badge">Топ-барбер</span>
+            <img src="assets/barber-1.jpg" alt="Артём — топ-барбер" loading="lazy" width="900" height="1200">
+          </div>
+          <div class="barber__body">
+            <h3 class="barber__name">Артём</h3>
+            <p class="barber__spec">Классические стрижки</p>
+          </div>
+        </article>
+
+        <article class="barber reveal">
+          <div class="barber__media">
+            <span class="badge">Старший мастер</span>
+            <img src="assets/barber-2.jpg" alt="Кирилл — старший мастер" loading="lazy" width="900" height="1200">
+          </div>
+          <div class="barber__body">
+            <h3 class="barber__name">Кирилл</h3>
+            <p class="barber__spec">Фейды и текстура</p>
+          </div>
+        </article>
+
+        <article class="barber reveal">
+          <div class="barber__media">
+            <span class="badge">Барбер</span>
+            <img src="assets/barber-3.jpg" alt="Максим — барбер" loading="lazy" width="900" height="1200">
+          </div>
+          <div class="barber__body">
+            <h3 class="barber__name">Максим</h3>
+            <p class="barber__spec">Борода и бритьё</p>
+          </div>
+        </article>
+
+        <article class="barber reveal">
+          <div class="barber__media">
+            <span class="badge">Барбер</span>
+            <img src="assets/barber-4.jpg" alt="Дмитрий — барбер" loading="lazy" width="900" height="1200">
+          </div>
+          <div class="barber__body">
+            <h3 class="barber__name">Дмитрий</h3>
+            <p class="barber__spec">Современные формы</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Прайс</p>
+          <h2 class="title">Наши услуги</h2>
+        </div>
+        <p class="section__note">Фиксированная цена, точное время и никаких допродаж.</p>
+      </div>
+
+      <div class="services__grid">
+        <!-- ФОТО-ЗАГЛУШКИ: фоны услуг -->
+        <a class="service reveal" href="https://t.me" target="_blank" rel="noopener">
+          <span class="badge">от 2 000 ₽</span>
+          <img src="assets/service-1.jpg" alt="" loading="lazy" width="900" height="1200">
+          <div class="service__body">
+            <h3 class="service__name">Мужская стрижка</h3>
+            <p class="service__desc">Форма, текстура и укладка под ваш тип волос.</p>
+          </div>
+          <span class="service__arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="sr-only">Записаться на мужскую стрижку</span>
+        </a>
+
+        <a class="service reveal" href="https://t.me" target="_blank" rel="noopener">
+          <span class="badge">от 1 500 ₽</span>
+          <img src="assets/service-2.jpg" alt="" loading="lazy" width="900" height="1200">
+          <div class="service__body">
+            <h3 class="service__name">Оформление бороды</h3>
+            <p class="service__desc">Контур, длина и уход — борода держит форму.</p>
+          </div>
+          <span class="service__arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="sr-only">Записаться на оформление бороды</span>
+        </a>
+
+        <a class="service reveal" href="https://t.me" target="_blank" rel="noopener">
+          <span class="badge">от 3 200 ₽</span>
+          <img src="assets/service-3.jpg" alt="" loading="lazy" width="900" height="1200">
+          <div class="service__body">
+            <h3 class="service__name">Комбо: стрижка + борода</h3>
+            <p class="service__desc">Полный образ за один визит, 75 минут.</p>
+          </div>
+          <span class="service__arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="sr-only">Записаться на комбо</span>
+        </a>
+
+        <a class="service reveal" href="https://t.me" target="_blank" rel="noopener">
+          <span class="badge">от 2 800 ₽</span>
+          <img src="assets/service-4.jpg" alt="" loading="lazy" width="900" height="1200">
+          <div class="service__body">
+            <h3 class="service__name">Королевское бритьё</h3>
+            <p class="service__desc">Опасная бритва, горячие полотенца, идеальная гладкость.</p>
+          </div>
+          <span class="service__arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="sr-only">Записаться на королевское бритьё</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- РАБОТЫ -->
+  <section class="works" id="works">
+    <div class="works__pin">
+      <div class="works__head">
+        <div>
+          <p class="eyebrow">Портфолио</p>
+          <h2 class="title">Наши работы</h2>
+        </div>
+        <p class="section__note">Прокрутите — лента сдвинется. Или потяните её мышью.</p>
+      </div>
+
+      <div class="works__viewport">
+        <div class="works__track">
+          <!-- ФОТО-ЗАГЛУШКИ: готовые стрижки и бороды -->
+          <figure class="work">
+            <img src="assets/work-1.jpg" alt="Стрижка кроп" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Кроп</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-2.jpg" alt="Фейд и оформленная борода" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Фейд и борода</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-3.jpg" alt="Классическая стрижка" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Классика</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-4.jpg" alt="Текстурный фейд" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Текстурный фейд</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-5.jpg" alt="Кудрявая стрижка" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Кудри</figcaption>
+          </figure>
+          <figure class="work">
+            <img src="assets/work-6.jpg" alt="Контур бороды" loading="lazy" width="900" height="1200">
+            <figcaption class="work__label">Борода: контур</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__card">
+      <div class="footer__top">
+        <a class="logo logo--light" href="#top" aria-label="21w12 — на главную">
+          <span class="logo__mark" aria-hidden="true">21</span>
+          <span class="logo__text">21w12</span>
+        </a>
+
+        <nav class="footer__nav" aria-label="Навигация в подвале">
+          <a href="#barbers">Барберы</a>
+          <a href="#services">Услуги</a>
+          <a href="#works">Наши работы</a>
+        </nav>
+
+        <a class="btn btn--light" href="https://t.me" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+
+      <div class="footer__bottom">
+        <p>Москва, Столярный переулок, 12</p>
+        <p>Ежедневно, 10:00 — 22:00</p>
+        <p>© 2026 21w12</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
